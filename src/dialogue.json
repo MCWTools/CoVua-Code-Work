@@ -1,0 +1,83 @@
+{
+ "wrongGeneric": [
+  "nước hợp lệ nhưng chưa đạt mục tiêu.",
+  "chưa đúng ý bài này, đọc lại mục tiêu nhé.",
+  "nước này chưa giải quyết được yêu cầu."
+ ],
+ "lineWrong1": [
+  "chưa đúng với khai cuộc này. Hãy nghĩ khai cuộc muốn làm gì ở bước này (chiếm trung tâm? phát triển quân? bảo vệ?).",
+  "đây không phải nước của khai cuộc này. Thử nghĩ: quân nào chưa phát triển? trung tâm đã chiếm chưa?"
+ ],
+ "lineWrong2": [
+  "chưa đúng. Mũi tên sẽ hiện sau khi thử lại.",
+  "vẫn chưa đúng. Hãy nhìn gợi ý mũi tên sau khi thử lại."
+ ],
+ "retry1": [
+  "Thử lại nhé. Còn 1 lần trước khi hiện mũi tên.",
+  "Chưa được, bình tĩnh thử ý khác. Sai thêm 1 lần sẽ hiện mũi tên."
+ ],
+ "arrow": [
+  "💡 Sai 2 lần rồi. Mũi tên nhấp nháy là nước đúng – hãy đi theo.",
+  "💡 Mũi tên nhấp nháy chỉ nước đúng. Đi theo rồi nghĩ vì sao nó đúng."
+ ],
+ "stalemate": [
+  "Hòa pat! Vua đối phương không bị chiếu nhưng hết nước đi → ván hòa."
+ ],
+ "mistWrong1": [
+  "Chưa đúng. Quay lại 4 câu hỏi và thử một ý khác. Còn 1 lần trước khi hiện mũi tên.",
+  "Chưa ổn. Kiểm tra lại đe dọa của đối thủ rồi thử nước khác. Còn 1 lần trước mũi tên."
+ ],
+ "mistArrow": [
+  "💡 Sai 2 lần – Stockfish chỉ cho bạn bằng mũi tên nhấp nháy. Hãy đi nước đó và nghĩ vì sao nó tốt.",
+  "💡 Mũi tên nhấp nháy là nước Stockfish chọn. Đi thử rồi xem lời giải thích."
+ ],
+ "mistBest": [
+  "chính là nước tốt nhất của Stockfish.",
+  "trùng với lựa chọn số 1 của Stockfish."
+ ],
+ "mistGood": [
+  "là một nước tốt (Stockfish thích nhất: {best}).",
+  "cũng ổn, gần ngang nước Stockfish ưu tiên ({best})."
+ ],
+ "congrats": [
+  "Chúc mừng!",
+  "Chuẩn rồi!",
+  "Tuyệt!"
+ ],
+ "think": [
+  "Đối thủ đang <b>đe dọa</b> gì? Hãy nhìn các quân đối phương đang hướng vào Vua và quân của bạn.",
+  "Vua bạn ở <b>{ks}</b>. Nó có an toàn không? Có đường chiếu nào đang mở ra không?",
+  "{hang}",
+  "Với mỗi nước bạn định đi: <b>đối thủ có thể trả lời bằng nước chiếu hoặc ăn quân không?</b>"
+ ],
+ "hangYes": "Quân của bạn <b>không được bảo vệ</b>: {list}.",
+ "hangNo": "Quân nào của bạn được bảo vệ yếu? Đừng để quân nào “treo”.",
+ "hint_attack": [
+  "Thử tấn công xem? Ở thế này có một nước chiếu/đe dọa mạnh cho bạn.",
+  "Maybe try attacking? Có nước chiếu hợp lý – thử nghĩ quân nào chiếu được Vua đối thủ."
+ ],
+ "hint_capture": [
+  "Có quân đối thủ đang hở. Thử nhìn xem có quân nào ăn được không.",
+  "Thử ăn quân? Hãy tìm quân đối thủ không được bảo vệ."
+ ],
+ "hint_king": [
+  "Vua bạn cần an toàn hơn. Thử nghĩ tới nhập thành hoặc đưa Vua ra khỏi nguy hiểm.",
+  "Maybe try keeping your King safe? Thử nhập thành hoặc nước liên quan tới Vua."
+ ],
+ "hint_save": [
+  "Có quân của bạn đang bị đe dọa. Thử cứu nó trước: di chuyển hoặc bảo vệ nó.",
+  "Quân nào của bạn đang bị tấn công? Thử cứu quân đó."
+ ],
+ "hint_develop": [
+  "Bạn còn quân chưa ra trận (Mã/Tượng). Thử phát triển một quân.",
+  "Thử đưa Mã hoặc Tượng ra khỏi hàng cuối."
+ ],
+ "hint_center": [
+  "Thử chiếm trung tâm bằng Tốt (cột d hoặc e).",
+  "Maybe try the center? Một nước Tốt ở trung tâm sẽ giúp."
+ ],
+ "hint_generic": [
+  "Thử nghĩ nước giúp vừa tự vệ vừa không để đối thủ chiếu hoặc ăn quân.",
+  "Kiểm tra lại: nước của bạn có để đối thủ chiếu hoặc ăn quân miễn phí không?"
+ ]
+}

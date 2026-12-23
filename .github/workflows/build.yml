@@ -1,0 +1,68 @@
+name: Build Cờ Vua
+on:
+  push:
+    branches: [main]
+    tags: ['v*']
+  pull_request:
+  workflow_dispatch:
+permissions:
+  contents: write
+jobs:
+  android:
+    runs-on: ubuntu-24.04
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 22
+          cache: npm
+      - uses: actions/setup-java@v4
+        with:
+          distribution: temurin
+          java-version: '17'
+      - uses: android-actions/setup-android@v3
+      - uses: gradle/actions/setup-gradle@v4
+        with:
+          gradle-version: '8.7'
+      - run: npm ci && node prepare-build.js
+      - run: gradle -p apk/proj assembleDebug --no-daemon
+      - uses: actions/upload-artifact@v4
+        with:
+          name: android
+          path: apk/proj/app/build/outputs/apk/debug/*.apk
+  windows:
+    runs-on: windows-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 22
+          cache: npm
+      - uses: actions/setup-go@v5
+        with:
+          go-version-file: exe/go.mod
+      - run: npm ci
+      - run: node prepare-build.js
+      - run: go build -ldflags="-s -w -H windowsgui" -o CoVuaMaster.exe .
+        working-directory: exe
+      - uses: actions/upload-artifact@v4
+        with:
+          name: windows
+          path: exe/CoVuaMaster.exe
+  release:
+    if: startsWith(github.ref, 'refs/tags/v')
+    needs: [android, windows]
+    runs-on: ubuntu-24.04
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          fetch-depth: 0
+      - uses: actions/download-artifact@v4
+        with:
+          path: artifacts
+      - name: Publish
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          git log -1 --format=%B > notes.txt
+          gh release create "$GITHUB_REF_NAME" artifacts/android/*.apk artifacts/windows/*.exe --title "$GITHUB_REF_NAME" --notes-file notes.txt

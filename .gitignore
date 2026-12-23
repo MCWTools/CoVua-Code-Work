@@ -1,0 +1,11 @@
+node_modules/
+dist/
+.gradle/
+**/build/
+*.apk
+*.exe
+*.keystore
+*.jks
+local.properties
+exe/app.html
+apk/proj/app/src/main/assets/index.html

@@ -1,0 +1,1 @@
+module.exports='.pc{display:block;width:100%;height:100%;overflow:visible}.pc.w{--f:#fdfdfd;--s:#262522;--d:#262522}.pc.b{--f:#3a3835;--s:#151413;--d:#f2f2f2}';

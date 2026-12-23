@@ -1,0 +1,15 @@
+{
+  "name": "covua-master",
+  "version": "1.9.1",
+  "private": true,
+  "description": "Cờ Vua Master — game cờ vua 1 file HTML (Stockfish 19 lite wasm)",
+  "scripts": {
+    "build": "node build.js",
+    "build:nosf": "node build.js --nosf",
+    "build:apk": "node build.js && node -e \"require('fs').copyFileSync('dist/chess.html','apk/proj/app/src/main/assets/index.html')\" && cd apk/proj && gradle assembleRelease --no-daemon",
+    "build:exe": "node build.js && node -e \"require('fs').copyFileSync('dist/chess.html','exe/app.html')\" && cd exe && go build -ldflags=\"-s -w -H windowsgui\" -o CoVuaMaster.exe .",
+    "build:setup": "npm run build:exe && node -e \"require('fs').copyFileSync('exe/CoVuaMaster.exe','setup/CoVuaMaster.exe')\" && cd setup && go build -ldflags=\"-s -w -H windowsgui\" -o CoVuaMaster-Setup.exe .",
+    "test:perft": "node test_perft.js"
+  },
+  "dependencies": { "stockfish": "^19.0.1" }
+}
